@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<title>Web saytlar yaratish | Professional frontend xizmatlar</title>
+
+<meta name="description" content="Web saytlar yaratish xizmati. Biznes, o‘quv markazlar va tarjimonlar uchun zamonaviy va ishonchli web saytlar.">
+
+<meta name="keywords" content="web saytlar, web sayt yaratish, sayt yasash, frontend dasturchi">
+
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Dasturchi<span>.</span>web</div>
+  <nav>
+    <a href="#services">Xizmatlar</a>
+    <a href="#why">Nega biz?</a>
+    <a href="#contact">Bog‘lanish</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Ishonchli <span>zamonaviy web saytlar</span></h1>
+  <p>Biznesingiz uchun tez, chiroyli va samarali saytlar</p>
+  <a class="btn" href="https://t.me/Frontend_code_07" target="_blank">
+    Telegramda bog‘lanish
+  </a>
+</section>
+
+<section id="services" class="section">
+  <h2>Xizmatlarimiz</h2>
+
+  <div class="cards">
+
+    <!-- 1-xizmat -->
+    <div class="card">
+      <h3>📘 O‘quv biznesi</h3>
+      <p>
+        O‘quv markazlar, kurslar va trenerlar uchun
+        professional web saytlar.
+      </p>
+      <button onclick="goTelegram()">Bog‘lanish</button>
+    </div>
+
+    <!-- 2-xizmat -->
+    <div class="card">
+      <h3>🌍 Tarjimon xizmati</h3>
+      <p>
+        Tarjima xizmatlari uchun ishonchli,
+        sodda va tushunarli saytlar.
+      </p>
+      <button onclick="goTelegram()">Bog‘lanish</button>
+    </div>
+
+    <!-- 3-xizmat -->
+    <div class="card">
+      <h3>💼 Biznes sayt</h3>
+      <p>
+        Kompaniya va shaxsiy bizneslar uchun
+        zamonaviy web saytlar.
+      </p>
+      <button onclick="goTelegram()">Bog‘lanish</button>
+    </div>
+
+    <!-- 4-xizmat (YANGI) -->
+    <div class="card">
+      <h3>🧩 Boshqa xizmatlar</h3>
+      <p>
+        Landing page, portfolio saytlar, saytni
+        yangilash va texnik yordam.
+      </p>
+      <button onclick="goTelegram()">Bog‘lanish</button>
+    </div>
+
+  </div>
+</section>
+
+  </div>
+</section>
+
+<section id="why" class="section dark">
+  <h2>Nega aynan biz?</h2>
+  <ul class="reasons">
+    <li>✅ Tez va sifatli</li>
+    <li>✅ Telefonlarga mos dizayn</li>
+    <li>✅ Arzon narxlar</li>
+    <li>✅ Doimiy aloqa</li>
+  </ul>
+</section>
+
+<section id="contact" class="section">
+  <h2>Web sayt kerakmi?</h2>
+  <p>Hoziroq biz bilan bog‘laning</p>
+  <a class="btn big" href="https://t.me/Frontend_code_07" target="_blank">
+    Telegram orqali yozish
+  </a>
+</section>
+
+<footer>
+  © 2026 Nurbek Web Studio | Barcha huquqlar himoyalangan
+</footer>
+
+<script src="app.js"></script>
+<section class="hero hero-flex">
+  
+  <div class="hero-text">
+    <h1>Ishonchli va <span>zamonaviy web saytlar</span></h1>
+    <p>Biznesingizni internetda rivojlantiramiz</p>
+    <a class="btn" href="https://t.me/Frontend_code_07" target="_blank">
+      Telegramda bog‘lanish
+    </a>
+  </div>
+
+  <div class="hero-image">
+    
+    <img src="m.png" alt="Web dasturchi">
+  </div>
+
+</section>
+<section class="section dark" id="ideas">
+  <h2>💡 O‘z g‘oyangizni yozib qoldiring</h2>
+  <p>Takliflaringiz biz uchun muhim</p>
+
+  <div class="chat-box">
+    <input type="text" id="username" placeholder="Ismingiz">
+    <textarea id="message" placeholder="G‘oyangiz yoki fikringiz..."></textarea>
+    <button onclick="addMessage()">Yuborish</button>
+  </div>
+
+  <div id="messages"></div>
+</section>
+
+</body>
+</html>
